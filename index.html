@@ -73,13 +73,23 @@
       </div>
     </header>
 
-    <main>
+   <main>
       <!-- content -->
-      <section id="video-materi">
-        <h2>🎬 Video Penjelasan Aljabar</h2>
-        <video width="640" height="360" controls>
-          <source src="video.mp4" type="video/mp4">
-        </video>
+      <section class="card fadeIn">
+        <div class="section-title">
+          <h2>📺 Video Pembelajaran</h2>
+          <div class="small">(YouTube embed)</div>
+        </div>
+
+        <!-- ✅ Diperbaiki bagian embed YouTube -->
+        <div class="video-wrap">
+          <iframe id="yt" 
+            src="https://www.youtube.com/embed/-O09_06OcIM?si=YvQRWkyGZR-eIdN6" 
+            title="Video Pembelajaran Aljabar"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
 
         <div style="margin-top:20px">
           <div class="lead fade-step">🌿 <b>Bentuk aljabar</b> adalah ekspresi yang terdiri dari <b>huruf (variabel)</b> dan <b>bilangan</b>.</div>
@@ -203,7 +213,7 @@ function check1(){
   if(norm(val)==='13x+5y'){fb.textContent='✅ Benar! Hasilnya adalah 13x+5y';fb.style.color='green';}
   else{fb.textContent='❌ Coba lagi, jumlahkan koefisiennya.';fb.style.color='crimson';}
 }
-function showHint(){document.getElementById('fb1').textContent='Hint: tambahkan angka di depan x (3 + 5).';}
+function showHint(){document.getElementById('fb1').textContent='Hint: tambahkan angka x dengan x dan y dengan y.';}
 function check2(){
   const val=document.getElementById('ans2').value;
   const fb=document.getElementById('fb2');
